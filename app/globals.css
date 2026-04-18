@@ -385,10 +385,10 @@ button {
 
 .topbar-time-inner {
   display: flex;
-  justify-content: flex-end;
-  align-items: flex-end;
-  padding-top: 6px;
-  padding-bottom: 6px;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
 }
 
 .topbar-time-right {
@@ -648,7 +648,7 @@ body.high-contrast .social-tab.active {
 
 /* ---- HEADER ---- */
 .header {
-  background: var(--white);
+  background: var(--primary-dark);
   box-shadow: var(--shadow-sm);
   position: sticky;
   top: 0;
@@ -664,7 +664,22 @@ body.high-contrast .social-tab.active {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 10px 0;
+  padding: 0;
+}
+
+.header-social {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-social a {
+  transition: opacity 0.3s;
+}
+
+.header-social a:hover {
+  opacity: 1;
+  color: var(--accent) !important;
 }
 
 .header-logo {
@@ -711,7 +726,7 @@ body.high-contrast .social-tab.active {
   padding: 10px 14px;
   font-size: 0.88rem;
   font-weight: 600;
-  color: var(--text-dark);
+  color: var(--white);
   transition: all var(--transition);
   border-radius: var(--radius-sm);
   white-space: nowrap;
@@ -1144,8 +1159,8 @@ body.high-contrast .social-tab.active {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(255,140,0,0.1);
-  color: var(--accent);
+  background: var(--bg-section);
+  color: var(--text-dark);
   padding: 6px 16px;
   border-radius: 30px;
   font-size: 0.82rem;
